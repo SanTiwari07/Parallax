@@ -281,4 +281,6 @@ Independent Round 1 concept proposal for the **iQOO Builders Cup 2026** (not end
 
 </div>
 
-No license file is present in the repository; all rights are reserved by default until one is added.
+## Licence
+
+© 2026 Sanskar Tiwari and Shambhavi Patil. All rights reserved. You may view this project, but you need our written permission to use any part of it. See [LICENSE](LICENSE).
